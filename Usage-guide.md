@@ -49,9 +49,9 @@ You can select class and day in two selectors on the left panel
 3. Save it as '.CSV (MS-DOS)'
 4. If this file contains non-English letters, then you need to convert the file encoding to UTF-8 using third-party programs.
 ### **For windows you can convert file to UTF-8 using build-in notepad:**
-      1. Open the file with notepad.
-      2. Use 'Save As' function and select encoding to 'UTF-8' in selector and press 'Save'
-      3. Success!
+* Open the file with notepad.
+* Use 'Save As' function and select encoding to 'UTF-8' in selector and press 'Save'
+* Success!
 
 ## Importing data from .CSV to program
 1. Go to menu 'File' on the top and click 'Import' button
