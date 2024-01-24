@@ -40,7 +40,20 @@ You can select class and day in two selectors on the left panel
 
 **Markup words:**
 '!Class' - add class, must be in 'A' column. Class name must be in 'B' column.
+'!Day' - set day to add lessons, must be in 'A' column. Day id must be in 'B' column.
+Note: Day id can be 1-7 (Monday-Sunday)
 
+**Adding lessons format**
+In column "A" must be lesson's time.
+In column "B" must be lesson's name.
+In column "C" must be lesson's teacher.
+
+3. Save it as '.CSV (MS-DOS)'
+4. If this file contains non-English letters, then you need to convert the file encoding to UTF-8 using third-party programs.
+**For windows you can convert file to UTF-8 using build-in notepad:**
+1. Open the file with notepad.
+2. Use 'Save As' function and select encoding to 'UTF-8' in selector and press 'Save'
+5. Success!
 ### Importing data from .CSV to program
 1. Go to menu 'File' on the top and click 'Import' button
 2. Select your .CSV file in filesystem and press 'Open' button
