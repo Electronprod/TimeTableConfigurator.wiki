@@ -15,3 +15,14 @@
 
 ### Using view changer
 You can select class and day in two selectors on the left panel
+
+### Adding new lesson
+1. Select class and day in view changer
+2. Fill all input fields on the right panel (In time field you must put time in format as '9:00' or '09:00')
+3. Press 'Add lesson' button
+4. Success!
+
+### Deleting lesson
+1. Select lesson to delete in list on the center
+2. Press 'Delete lesson' button
+3. Success!
