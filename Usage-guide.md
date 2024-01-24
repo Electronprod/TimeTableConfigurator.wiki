@@ -26,3 +26,23 @@ You can select class and day in two selectors on the left panel
 1. Select lesson to delete in list on the center
 2. Press 'Delete lesson' button
 3. Success!
+
+### Delete all data
+1. Go to menu 'File' on the top and click 'Clear' button
+2. Success!
+
+## Using 'import' feature
+
+### Creating .CSV file in Microsoft Exel
+1. Create new file in Exel
+2. You need to fill file with format like this:
+<img width="286" alt="image" src="https://github.com/Electronprod/TimeTableConfigurator/assets/80621922/f8791a13-0205-44ed-9690-4aec1f5d7cc3">
+
+**Markup words:**
+'!Class' - add class, must be in 'A' column. Class name must be in 'B' column.
+
+### Importing data from .CSV to program
+1. Go to menu 'File' on the top and click 'Import' button
+2. Select your .CSV file in filesystem and press 'Open' button
+3. Wait for message 'Import done'. If you received other, check *[this page](https://github.com/Electronprod/TimeTableConfigurator/wiki/Problems)*.
+4. Success!
