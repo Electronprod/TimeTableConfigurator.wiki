@@ -58,3 +58,10 @@ You can select class and day in two selectors on the left panel
 2. Select your .CSV file in filesystem and press 'Open' button
 3. Wait for message 'Import done'. If you received other, check *[this page](https://github.com/Electronprod/TimeTableConfigurator/wiki/Problems)*.
 4. Success!
+
+# Using 'Send' function
+* Go to menu 'File' on the top and click 'Send' button
+* Enter in first dialog message enter server's adress in format: 'IP:PORT'
+* Enter in second dialog message enter auth information in format: 'LOGIN:PASSWORD'
+* Wait for message 'Sent data to server.' If you received other, check *[this page](https://github.com/Electronprod/TimeTableConfigurator/wiki/Problems)*.
+
