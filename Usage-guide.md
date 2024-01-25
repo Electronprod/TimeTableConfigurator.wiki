@@ -29,7 +29,7 @@ You can select class and day in two selectors on the left panel
 1. Go to menu 'File' on the top and click 'Clear' button
 2. Success!
 
-# Using 'import' feature
+# Using 'Import' function
 
 ## Creating .CSV file in Microsoft Exel
 1. Create new file in Exel
@@ -58,6 +58,11 @@ You can select class and day in two selectors on the left panel
 2. Select your .CSV file in filesystem and press 'Open' button
 3. Wait for message 'Import done'. If you received other, check *[this page](https://github.com/Electronprod/TimeTableConfigurator/wiki/Problems)*.
 4. Success!
+
+# Using 'Export' feature
+1. Go to menu 'File' on the top and click 'Send' button
+2. Save configuration file in location you want
+3. Success!
 
 # Using 'Send' function
 * Go to menu 'File' on the top and click 'Send' button
