@@ -9,3 +9,5 @@
 * Notes:
 <br>Change "TimeTableConfigurator.jar" to name of file
 <br> Replace "JRE_PATH" with javaw.exe file path of your JRE
+
+4.If it doesn't help, write your problem to Issues and attach console log.
