@@ -31,3 +31,10 @@ Day id can be only number 1-7 (Monday-sunday)
 ## Error adding lesson to database.
 Incorrect format of your .CSV file or internal error.
 Check .CSV file format. If it's correct contact us in Issues
+
+# Send troubles
+## Incorrect auth data.
+Login or password you entered is incorrect. Try again
+
+## Error connecting to server: (reason)
+Error connecting to server. Check your internet connection. Check server adress. Try again.
