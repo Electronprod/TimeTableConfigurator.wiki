@@ -11,3 +11,23 @@
 <br> Replace "JRE_PATH" with javaw.exe file path of your JRE
 
 4. If it doesn't help, write your problem to Issues and attach console log.
+
+# CSV Import troubles
+## File is empty or unreadable.
+Make sure, that your .csv file has UTF-8 encoding.
+
+## Error creating new class.
+Internal error. Contact us in Issues.
+
+## Error in file format: classname isn't defined before day.
+Incorrect format of your .CSV file.
+
+## Error in file format: day isn't defined before lessons.
+Incorrect format of your .CSV file.
+
+## Day must be number!
+Day id can be only number 1-7 (Monday-sunday)
+
+## Error adding lesson to database.
+Incorrect format of your .CSV file or internal error.
+Check .CSV file format. If it's correct contact us in Issues
