@@ -7,8 +7,8 @@ Configurator application for *[TimeTableSite project](https://github.com/Electro
 ## ⚙️ Setup
 1. Download latest release of program
 2. Launch TimeTableConfigurator.jar file.
-If you have any problems, check *[this page.](https://github.com/Electronprod/TimeTableConfigurator/wiki/Problems)*
+If you have any problems, visit *[this page.](https://github.com/Electronprod/TimeTableConfigurator/wiki/Problems)*
 
 ## ⚖️ License
-This **TimeTableConfigurator** is distributed under the *[MIT](https://opensource.org/licenses/MIT)*.
+This **TimeTableConfigurator** is distributing under the *[MIT](https://opensource.org/licenses/MIT)*.
 Used **JSON.simple library** (Apache 2.0): *[CLICK  TO VIEW](https://github.com/fangyidong/json-simple?tab=Apache-2.0-1-ov-file)*
